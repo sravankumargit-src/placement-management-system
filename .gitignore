@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# React frontend
+placement-frontend/node_modules/
+placement-frontend/dist/
+
+# Spring Boot backend
+placement/target/

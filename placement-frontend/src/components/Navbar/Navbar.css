@@ -1,0 +1,8 @@
+.navbar { background: var(--navy); }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.logo { color: white; font-size: 22px; font-weight: bold; }
+
+.nav-links { display: flex; gap: 20px; flex-wrap: wrap; }
+.nav-links a { color: #c9d6e8; padding-bottom: 3px; border-bottom: 2px solid transparent; }
+.nav-links a:hover { color: white; }
+.nav-links a.active { color: white; border-bottom-color: var(--accent); }

@@ -1,0 +1,4 @@
+.search-box { max-width: 320px; margin-bottom: 15px; }
+
+.cgpa { font-weight: bold; color: var(--muted); }
+.cgpa-high { color: #2e7d32; }

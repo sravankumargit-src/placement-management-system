@@ -1,0 +1,3 @@
+.message-box { padding: 10px 14px; border-radius: 6px; margin-bottom: 15px; }
+.message-box.error { background: #fdecea; color: #c0392b; }
+.message-box.success { background: #e8f5e9; color: #2e7d32; }
