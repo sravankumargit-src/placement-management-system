@@ -1,5 +1,5 @@
 // All calls to the Java server are here
-const BASE_URL = "http://localhost:8080/api";
+const BASE_URL = "https://placement-backend-cd3a.onrender.com";
 
 const request = async (path, method, body) => {
   const options = {
