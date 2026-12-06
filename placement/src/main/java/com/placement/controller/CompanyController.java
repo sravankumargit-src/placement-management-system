@@ -19,7 +19,10 @@ import com.placement.repository.PlacementRepository;
 
 @RestController
 @RequestMapping("/api/companies")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://sravankumargit-src.github.io"
+})
 public class CompanyController {
 
     @Autowired

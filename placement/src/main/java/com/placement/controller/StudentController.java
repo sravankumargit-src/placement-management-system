@@ -19,7 +19,10 @@ import com.placement.repository.StudentRepository;
 
 @RestController
 @RequestMapping("/api/students")
-@CrossOrigin(origins = "http://localhost:5173") // lets React call this API
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://sravankumargit-src.github.io"
+}) // lets React call this API
 public class StudentController {
 
     @Autowired
